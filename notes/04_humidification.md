@@ -6,14 +6,14 @@
 
 | 용어 | 정의 | 식 |
 |---|---|---|
-| 습도 $\mathcal{H}$ | 건조 기체 단위 질량당 증기 질량 | $\mathcal{H} = \dfrac{M_A}{M_B}\dfrac{p_A}{P - p_A}$ |
-| 포화 습도 $\mathcal{H}_s$ | $p_A = P_A$(증기압)일 때 | $\mathcal{H}_s = \dfrac{M_A}{M_B}\dfrac{P_A}{P-P_A}$ |
-| 백분율 습도 $\mathcal{H}_A$ | $100\,\mathcal{H}/\mathcal{H}_s$ | |
-| 상대 습도 $\mathcal{H}_R$ | $100\,p_A/P_A$ | |
+| 습도 $`\mathcal{H}`$ | 건조 기체 단위 질량당 증기 질량 | $`\mathcal{H} = \dfrac{M_A}{M_B}\dfrac{p_A}{P - p_A}`$ |
+| 포화 습도 $`\mathcal{H}_s`$ | $`p_A = P_A`$(증기압)일 때 | $`\mathcal{H}_s = \dfrac{M_A}{M_B}\dfrac{P_A}{P-P_A}`$ |
+| 백분율 습도 $`\mathcal{H}_A`$ | $`100\,\mathcal{H}/\mathcal{H}_s`$ | |
+| 상대 습도 $`\mathcal{H}_R`$ | $`100\,p_A/P_A`$ | |
 | 이슬점 | 냉각했을 때 포화되는 온도 | |
-| 습비열 $c_s$ | 건조 기체 1 lb와 동반 증기를 1°F 올리는 열 | $c_s = 0.24 + 0.45\,\mathcal{H}$ (Btu/lb·°F) |
-| 습부피 $v_H$ | 건조 기체 1 lb와 동반 증기의 부피 | |
-| 총 엔탈피 $H_y$ | 건조 기체 1 lb와 동반 증기의 엔탈피 | $H_y = c_s(T - T_0) + \mathcal{H}\lambda_0$ |
+| 습비열 $`c_s`$ | 건조 기체 1 lb와 동반 증기를 1°F 올리는 열 | $`c_s = 0.24 + 0.45\,\mathcal{H}`$ (Btu/lb·°F) |
+| 습부피 $`v_H`$ | 건조 기체 1 lb와 동반 증기의 부피 | |
+| 총 엔탈피 $`H_y`$ | 건조 기체 1 lb와 동반 증기의 엔탈피 | $`H_y = c_s(T - T_0) + \mathcal{H}\lambda_0`$ |
 
 ## 4.2 단열 포화기와 습도 도표
 
@@ -35,7 +35,7 @@ $$
 \frac{\mathcal{H}_w - \mathcal{H}}{T - T_w} = \frac{h_y/k_y}{M_B \lambda_w}
 $$
 
-- **Lewis 관계**: 공기–물 계에서는 $h_y/(M_B k_y) \approx c_s$이다. 그래서 습구선(psychrometric line)과 단열 냉각선이 거의 같고, **습구 온도 ≈ 단열 포화 온도**가 된다.
+- **Lewis 관계**: 공기–물 계에서는 $`h_y/(M_B k_y) \approx c_s`$이다. 그래서 습구선(psychrometric line)과 단열 냉각선이 거의 같고, **습구 온도 ≈ 단열 포화 온도**가 된다.
 - 다른 계(예: 공기–톨루엔)에서는 두 온도가 다르다.
 
 ## 4.4 냉각탑
@@ -61,7 +61,7 @@ Z_T = \frac{G_y'}{k_y a M_B}\int_{H_{ya}}^{H_{yb}}\frac{dH_y}{H_i - H_y}
 = H_{tG}\, N_{tG}
 $$
 
-- 계면 상태 $(T_i, H_i)$는 운전선 위의 점에서 기울기 $-h_x a/(k_y a M_B)$인 선을 그어 포화 곡선과 만나는 점으로 찾는다.
-- 액 막 저항을 무시하면 $H_i \approx H^*$(물 온도에서의 포화 엔탈피)로 놓고 총괄 계수 $K_y a$를 쓴다.
+- 계면 상태 $`(T_i, H_i)`$는 운전선 위의 점에서 기울기 $`-h_x a/(k_y a M_B)`$인 선을 그어 포화 곡선과 만나는 점으로 찾는다.
+- 액 막 저항을 무시하면 $`H_i \approx H^*`$(물 온도에서의 포화 엔탈피)로 놓고 총괄 계수 $`K_y a`$를 쓴다.
 
-> **시험 포인트**: 습도·상대습도 구분, 습구 온도와 단열 포화 온도가 같아지는 조건(Lewis 수 ≈ 1), 냉각탑의 엔탈피 추진력 $H_i - H_y$.
+> **시험 포인트**: 습도·상대습도 구분, 습구 온도와 단열 포화 온도가 같아지는 조건(Lewis 수 ≈ 1), 냉각탑의 엔탈피 추진력 $`H_i - H_y`$.

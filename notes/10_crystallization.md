@@ -35,15 +35,15 @@ $$
 \Delta c = c - c_s, \qquad S = c/c_s\ (\text{과포화비}), \qquad s = S - 1
 $$
 
-- 온도 퍼텐셜: $\Delta T_c = T_s - T_c = \kappa\,\Delta y$ (κ: T–y 선의 기울기)
+- 온도 퍼텐셜: $`\Delta T_c = T_s - T_c = \kappa\,\Delta y`$ (κ: T–y 선의 기울기)
 
 **세 영역 (Miers 도표)**
 
 | 영역 | 위치 | 현상 |
 |---|---|---|
-| 불포화 | 용해도 곡선 $c_s$ 아래 | 결정화 불가 |
-| 준안정 (metastable) | $c_s$와 초용해도 곡선 $c_m$ 사이 | 자발 핵생성은 어렵고, 씨결정은 자란다 |
-| 불안정 (labile) | $c_m$ 위 | 자발적 핵생성이 일어난다 |
+| 불포화 | 용해도 곡선 $`c_s`$ 아래 | 결정화 불가 |
+| 준안정 (metastable) | $`c_s`$와 초용해도 곡선 $`c_m`$ 사이 | 자발 핵생성은 어렵고, 씨결정은 자란다 |
+| 불안정 (labile) | $`c_m`$ 위 | 자발적 핵생성이 일어난다 |
 
 - 초용해도 곡선은 과포화를 만드는 속도, 교반 세기, 불순물, 열 이력에 따라 달라진다.
 
@@ -63,23 +63,23 @@ MgSO₄ 30% 용액 1000 kg을 60°F로 냉각하고, 냉각 중 물의 5%가 증
 | 2차 (secondary) | 이미 있는 결정과의 충돌, 마찰 → 산업 결정기에서 가장 중요 |
 
 **균일 핵생성 이론**
-- Young–Laplace: $\Delta p = 2\sigma/r$
-- Kelvin (Gibbs–Thomson) 식: 작은 입자일수록 용해도가 높다. $\ln S = \dfrac{2\sigma V_M}{rRT}$
+- Young–Laplace: $`\Delta p = 2\sigma/r`$
+- Kelvin (Gibbs–Thomson) 식: 작은 입자일수록 용해도가 높다. $`\ln S = \dfrac{2\sigma V_M}{rRT}`$
 - 반지름 r인 핵의 자유에너지 변화:
 
 $$
 \Delta G = -\frac{4}{3}\pi r^3 \Delta G_v + 4\pi r^2 \sigma
 $$
 
-- 부피 항(안정화)과 표면 항(불안정화)이 경쟁한다. $d\Delta G/dr = 0$에서 **임계 반지름**과 에너지 장벽이 정해진다.
+- 부피 항(안정화)과 표면 항(불안정화)이 경쟁한다. $`d\Delta G/dr = 0`$에서 **임계 반지름**과 에너지 장벽이 정해진다.
 
 $$
 r_c = \frac{2\sigma V_M}{RT\ln S}, \qquad
 \Delta G_{crit} = \frac{16\pi\sigma^3 V_M^2}{3(RT\ln S)^2}
 $$
 
-- r < $r_c$인 입자는 다시 녹고, r > $r_c$인 입자는 자란다.
-- 핵생성 속도: $B^\circ = A\exp\left[-\dfrac{16\pi\sigma^3 V_M^2 N_a}{3\nu^2(RT)^3(\ln S)^2}\right]$. 과포화가 어느 값을 넘으면 급격히 커진다.
+- r < $`r_c`$인 입자는 다시 녹고, r > $`r_c`$인 입자는 자란다.
+- 핵생성 속도: $`B^\circ = A\exp\left[-\dfrac{16\pi\sigma^3 V_M^2 N_a}{3\nu^2(RT)^3(\ln S)^2}\right]`$. 과포화가 어느 값을 넘으면 급격히 커진다.
 
 ## 10.7 결정 성장
 
@@ -104,7 +104,7 @@ $$
 - G는 결정 크기와 무관하다(ΔL 법칙)
 - 원료에 결정이 없다
 
-**개체수 밀도 (population density)**: $n = dN/dL$ (단위 부피, 단위 크기당 결정 수)
+**개체수 밀도 (population density)**: $`n = dN/dL`$ (단위 부피, 단위 크기당 결정 수)
 
 **개체수 수지**에서 다음을 얻는다.
 
@@ -114,13 +114,13 @@ $$
 n = n^\circ \exp\left(-\frac{L}{G\tau}\right)
 $$
 
-- τ = $V_{ML}/Q_{ML}$: 모액 체류시간
-- **ln n vs L 그래프가 직선**이다. 기울기는 $-1/(G\tau)$, 절편은 $\ln n^\circ$다. 실험 체 분석 데이터로 G와 $n^\circ$를 구한다.
-- 핵생성 속도: $B^\circ = G\, n^\circ$
+- τ = $`V_{ML}/Q_{ML}`$: 모액 체류시간
+- **ln n vs L 그래프가 직선**이다. 기울기는 $`-1/(G\tau)`$, 절편은 $`\ln n^\circ`$다. 실험 체 분석 데이터로 G와 $`n^\circ`$를 구한다.
+- 핵생성 속도: $`B^\circ = G\, n^\circ`$
 
 **결정 질량과 대표 크기**
-- 결정 하나의 질량: $m_p = f_v L^3 \rho_p$ (구형이면 $f_v = \pi/6$)
-- 모액 단위 부피당 결정 질량: $m_c = 6 f_v \rho_p n^\circ (G\tau)^4$
-- **질량 분포의 최빈 크기(dominant size)**: $L_{pd} = 3G\tau$
+- 결정 하나의 질량: $`m_p = f_v L^3 \rho_p`$ (구형이면 $`f_v = \pi/6`$)
+- 모액 단위 부피당 결정 질량: $`m_c = 6 f_v \rho_p n^\circ (G\tau)^4`$
+- **질량 분포의 최빈 크기(dominant size)**: $`L_{pd} = 3G\tau`$
 
-> **시험 포인트**: 준안정 영역의 의미, 임계 반지름 유도, 2차 핵생성이 산업적으로 중요한 이유, MSMPR의 $n = n^\circ e^{-L/G\tau}$와 $B^\circ = Gn^\circ$, $L_{pd} = 3G\tau$, 수화물 수율 계산 때 결정수 포함.
+> **시험 포인트**: 준안정 영역의 의미, 임계 반지름 유도, 2차 핵생성이 산업적으로 중요한 이유, MSMPR의 $`n = n^\circ e^{-L/G\tau}`$와 $`B^\circ = Gn^\circ`$, $`L_{pd} = 3G\tau`$, 수화물 수율 계산 때 결정수 포함.

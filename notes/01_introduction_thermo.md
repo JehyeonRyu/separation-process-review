@@ -65,10 +65,10 @@ $$
 
 | 개념 | 정의 | 이상계일 때 |
 |---|---|---|
-| 퓨가시티 계수 | $\phi_i = f_i / P$ | 1 |
-| 기상 부분 퓨가시티 계수 | $\bar\phi_{iV} = \bar f_{iV} / (y_i P)$ | 1 |
-| 활동도 | $a_i = \bar f_i / f_i^0$ | $a_{iL} = x_i$ |
-| 활동도계수 | $\gamma_{iL} = a_{iL}/x_i$ | 1 |
+| 퓨가시티 계수 | $`\phi_i = f_i / P`$ | 1 |
+| 기상 부분 퓨가시티 계수 | $`\bar\phi_{iV} = \bar f_{iV} / (y_i P)`$ | 1 |
+| 활동도 | $`a_i = \bar f_i / f_i^0`$ | $`a_{iL} = x_i`$ |
+| 활동도계수 | $`\gamma_{iL} = a_{iL}/x_i`$ | 1 |
 
 ## 1.5 K값, 상대휘발도, 선택도
 
@@ -79,12 +79,12 @@ K_{D,i} = \frac{x_i^{(1)}}{x_i^{(2)}}, \qquad
 \beta_{ij} = \frac{K_{D,i}}{K_{D,j}}
 $$
 
-- 기액: K값과 상대휘발도 α. 액액: 분배계수 $K_D$와 선택도 β.
-- **이상계(Raoult + Dalton)**: $K_i = P_i^{s}/P$
+- 기액: K값과 상대휘발도 α. 액액: 분배계수 $`K_D`$와 선택도 β.
+- **이상계(Raoult + Dalton)**: $`K_i = P_i^{s}/P`$
   - K는 조성과 무관하다.
   - K는 온도에 지수적으로 커지고(증기압 때문), 압력에 반비례한다.
   - 이때 α는 압력과 무관하다.
-- **수정 Raoult (비이상 액상)**: $y_i P = x_i \gamma_i P_i^{s}$ → $K_i = \gamma_i P_i^{s}/P$
+- **수정 Raoult (비이상 액상)**: $`y_i P = x_i \gamma_i P_i^{s}`$ → $`K_i = \gamma_i P_i^{s}/P`$
 
 ## 1.6 물성 모델 고르기
 
@@ -95,11 +95,11 @@ $$
 | 과잉 Gibbs 에너지 (γ 모델) | Margules, van Laar, Wilson, **NRTL**, UNIQUAC | 극성·수소결합 성분(물, 알코올) |
 | 예측 모델 | UNIFAC | 실험 파라미터가 없을 때 |
 
-- **확장 Antoine 식**: $\ln P^s = k_1 + k_2/(k_3+T) + k_4 T + k_5 \ln T + k_6 T^{k_7}$
-- **Clausius–Clapeyron**: $\Delta H^{vap} = R T^2\, \dfrac{d \ln P^s}{dT}$
-- **van der Waals**: $P = \dfrac{RT}{v-b} - \dfrac{a}{v^2}$ (a: 분자 간 인력, b: 분자 부피)
+- **확장 Antoine 식**: $`\ln P^s = k_1 + k_2/(k_3+T) + k_4 T + k_5 \ln T + k_6 T^{k_7}`$
+- **Clausius–Clapeyron**: $`\Delta H^{vap} = R T^2\, \dfrac{d \ln P^s}{dT}`$
+- **van der Waals**: $`P = \dfrac{RT}{v-b} - \dfrac{a}{v^2}`$ (a: 분자 간 인력, b: 분자 부피)
 - **대응상태 원리**: 환산온도·환산압력이 같으면 압축인자 Z가 비슷하다.
-  - 이심인자: $\omega = -\log (P^s/P_c)_{T_r = 0.7} - 1.0$
+  - 이심인자: $`\omega = -\log (P^s/P_c)_{T_r = 0.7} - 1.0`$
   - 구형 분자는 ω = 0이다. 예: 톨루엔 0.264, n-데칸 0.490, 에탄올 0.649
 
 > **시험 포인트**: 수소결합 성분(물–알코올)이 섞이면 EOS 대신 γ 모델(NRTL 등)을 쓴다. 이상계 K값은 조성과 무관하다.
