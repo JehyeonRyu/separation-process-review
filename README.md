@@ -22,6 +22,7 @@
 | 9 | [침출과 액액 추출, 초임계 추출](notes/09_leaching_extraction.md) | 향류 침출, 삼각 도표, 지렛대 규칙, 추출 인자, SCF |
 | 10 | [결정화](notes/10_crystallization.md) | 과포화, 준안정 영역, 핵생성, 결정 성장, MSMPR |
 | 11 | [팀 프로젝트: 분리탑 설계 가이드](notes/11_column_design_project.md) | 설계 순서, 검증, 추가 주제 |
+| 12 | [팀 프로젝트: IPA–물–시클로헥산 발표 노트](project-ipa-water-cyclohexane/README.md) | 불균일 공비 증류, DWSIM, 순도·회수율, 질의응답 |
 
 ## 한눈에 보는 요약
 
@@ -72,6 +73,7 @@
 - 공기–물 계에서는 습구 온도 ≈ 단열 포화 온도다(Lewis 관계). 다른 계에서는 다르다.
 - 습도 $`\mathcal{H}`$는 건조 기체 기준 질량비다. 상대습도와 다르다.
 
-## 관련 레포
+## 팀 프로젝트: IPA–물–시클로헥산 불균일 공비 증류
 
-- [ipa-water-cyclohexane-study](https://github.com/JehyeonRyu/ipa-water-cyclohexane-study): 분리공정 팀 프로젝트(IPA–물–시클로헥산 불균일 공비 증류) 발표 준비 노트
+- [발표 학습노트](project-ipa-water-cyclohexane/README.md): PPT v4 1–12페이지 해설, 질의응답 대비, 꼭 기억할 수치
+- [6페이지 발표 대본](project-ipa-water-cyclohexane/script-page6.md)
