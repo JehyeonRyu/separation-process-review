@@ -7,10 +7,10 @@
 - 물질수지는 성분마다 세울 수 있지만, 엔탈피 수지는 단마다 하나뿐이다.
 - xy 도표 하나로 상평형을 나타낼 수 없다. 그래서 K값과 상대휘발도로 계산한다.
 
-$$
+```math
 K_i = \frac{y_i}{x_i} = \frac{P_i'}{P}\ (\text{Raoult}), \qquad
 \alpha_{ij} = \frac{K_i}{K_j} = \frac{P_i'}{P_j'}
-$$
+```
 
 - K는 온도에 따라 크게 변하지만, α는 온도에 덜 민감하다. 그래서 α를 일정하다고 놓고 계산하는 경우가 많다.
 
@@ -28,9 +28,9 @@ $$
 
 원료 1 mol, 증발 분율 f, 성분 i마다 $`x_{Fi} = f y_{Di} + (1-f)x_{Bi}`$, $`y_{Di} = K_i x_{Bi}`$
 
-$$
+```math
 \sum_i x_{Bi} = \sum_i \frac{x_{Fi}}{f(K_i - 1) + 1} = 1
-$$
+```
 
 - 주어진 f(예: 60% 기화)와 P에서 T를 가정하고, 합이 1이 될 때까지 반복한다(예제 22.2).
 
@@ -46,9 +46,9 @@ $$
 
 **F — Fenske: 최소 단 수 (전환류)**
 
-$$
+```math
 N_{min} + 1 = \frac{\ln\left[\dfrac{x_{D,LK}}{x_{D,HK}}\cdot\dfrac{x_{B,HK}}{x_{B,LK}}\right]}{\ln \alpha_{LK,HK}}
-$$
+```
 
 - 어떤 두 성분 사이에도 쓸 수 있다. 그래서 핵심 성분이 아닌 성분의 분배를 추정할 때도 쓴다.
 - α는 탑정·중간·탑저 값의 평균(기하평균)을 쓰면 더 정확하다.
@@ -57,15 +57,15 @@ $$
 
 1. 원료 조건으로 θ(φ)를 구한다. θ는 $`\alpha_{HK} < \theta < \alpha_{LK}`$ 사이의 근이다.
 
-$$
+```math
 \sum_i \frac{\alpha_i x_{Fi}}{\alpha_i - \theta} = 1 - q
-$$
+```
 
 2. 그 θ로 최소 환류비를 계산한다.
 
-$$
+```math
 R_{Dm} + 1 = \sum_i \frac{\alpha_i x_{Di}}{\alpha_i - \theta}
-$$
+```
 
 - 가정: 일정 몰 유량, 위아래 불변 구역(invariant zone)에서 α가 같다.
 - **Class 1**: 모든 성분이 탑정과 탑저 양쪽에 분배된다. 핀치가 원료단에 하나 생긴다.
@@ -74,9 +74,9 @@ $$
 
 **G — Gilliland: 실제 단 수**
 
-$$
+```math
 X = \frac{R_D - R_{Dm}}{R_D + 1}\quad\rightarrow\quad Y = \frac{N - N_{min}}{N + 1}\ (\text{Fig. 22.5에서 읽는다})
-$$
+```
 
 - 대체 그래프(Fig. 22.6)는 $`R_D/R_{Dm}`$로 $`N/N_{min}`$을 바로 읽는다. 해석식으로는 Molokanov 식이 있다.
 

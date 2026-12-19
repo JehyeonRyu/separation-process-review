@@ -51,17 +51,17 @@
 
 평형에서는 전체 Gibbs 에너지가 최소이고, 각 성분의 화학퍼텐셜이 모든 상에서 같다.
 
-$$
+```math
 dG = -S\,dT + V\,dP + \sum_i \mu_i\, dN_i
 \quad\Rightarrow\quad
 \mu_i^{(1)} = \mu_i^{(2)} = \cdots = \mu_i^{(N_p)}
-$$
+```
 
 이를 퓨가시티로 바꾸면 다음과 같다(T, P도 모든 상에서 같아야 한다).
 
-$$
+```math
 \bar f_i^{(1)} = \bar f_i^{(2)} = \cdots
-$$
+```
 
 | 개념 | 정의 | 이상계일 때 |
 |---|---|---|
@@ -72,12 +72,12 @@ $$
 
 ## 1.5 K값, 상대휘발도, 선택도
 
-$$
+```math
 K_i = \frac{y_i}{x_i}, \qquad
 \alpha_{ij} = \frac{K_i}{K_j}, \qquad
 K_{D,i} = \frac{x_i^{(1)}}{x_i^{(2)}}, \qquad
 \beta_{ij} = \frac{K_{D,i}}{K_{D,j}}
-$$
+```
 
 - 기액: K값과 상대휘발도 α. 액액: 분배계수 $`K_D`$와 선택도 β.
 - **이상계(Raoult + Dalton)**: $`K_i = P_i^{s}/P`$

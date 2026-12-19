@@ -8,18 +8,18 @@
 
 원료 1 mol 기준, 증발 분율 f:
 
-$$
+```math
 x_F = f\,y_D + (1-f)\,x_B
 \quad\Rightarrow\quad
 y_D = -\frac{1-f}{f}x_B + \frac{x_F}{f}
-$$
+```
 
 - 이 직선(기울기 $`-(1-f)/f`$, 점 $`(x_F, x_F)`$를 지남)과 평형 곡선의 교점이 $`(x_B, y_D)`$다.
 - 이상 혼합물의 평형 곡선(상대휘발도 α가 일정):
 
-$$
+```math
 y = \frac{\alpha x}{1 + (\alpha - 1)x}, \qquad \alpha_{AB} = \frac{P_A'}{P_B'}
-$$
+```
 
 - f는 직접 정하는 값이 아니다. 들어오는 액의 엔탈피와 나가는 흐름의 엔탈피 수지로 정해진다.
 
@@ -31,11 +31,11 @@ $$
 
 ## 6.3 전체 물질수지
 
-$$
+```math
 F = D + B, \qquad F x_F = D x_D + B x_B
 \quad\Rightarrow\quad
 D = F\frac{x_F - x_B}{x_D - x_B}
-$$
+```
 
 ## 6.4 일정 몰 유량 (constant molal overflow, CMO)
 
@@ -47,17 +47,17 @@ $$
 
 **정류부 조작선**
 
-$$
+```math
 y_{n+1} = \frac{R_D}{R_D+1}x_n + \frac{x_D}{R_D+1}
-$$
+```
 
 - 점 $`(x_D, x_D)`$를 지나고, y절편은 $`x_D/(R_D+1)`$이다.
 
 **탈거부 조작선**
 
-$$
+```math
 y_{m+1} = \frac{\bar L}{\bar L - B}x_m - \frac{B x_B}{\bar L - B}
-$$
+```
 
 - 점 $`(x_B, x_B)`$를 지난다.
 
@@ -65,13 +65,13 @@ $$
 
 q는 원료 1 mol당 탈거부 액 유량이 늘어나는 양이다.
 
-$$
+```math
 \bar L = L + qF, \qquad V = \bar V + (1-q)F
-$$
+```
 
-$$
+```math
 y = -\frac{q}{1-q}x + \frac{x_F}{1-q}
-$$
+```
 
 | 원료 상태 | q | 원료선 기울기 |
 |---|---|---|
@@ -106,9 +106,9 @@ $$
 
 전환류($`R_D \to \infty`$)에서는 D = 0이고, 조작선이 대각선과 겹친다. 이때 단 수가 최소다.
 
-$$
+```math
 N_{min} + 1 = \frac{\ln\left[\dfrac{x_D}{1-x_D}\cdot\dfrac{1-x_B}{x_B}\right]}{\ln \alpha_{AB}}
-$$
+```
 
 (+1은 재비기를 포함한다는 뜻이다. α가 탑 위아래에서 다르면 기하평균을 쓴다.)
 
@@ -116,11 +116,11 @@ $$
 
 환류비를 줄이면 단 수가 늘어나다가, 조작선이 평형선에 닿는 순간(**핀치점**) 단 수가 무한대가 된다.
 
-$$
+```math
 \frac{R_{Dm}}{R_{Dm}+1} = \frac{x_D - y'}{x_D - x'}
 \quad\Rightarrow\quad
 R_{Dm} = \frac{x_D - y'}{y' - x'}
-$$
+```
 
 - $`(x', y')`$는 원료선과 평형 곡선의 교점이다.
 - **주의**: 비이상계(평형 곡선이 오목하게 꺾이는 계)는 핀치가 원료단이 아닌 곳에서 생긴다. 이때는 $`(x_D, x_D)`$에서 평형 곡선에 **접선**을 그려 $`R_{Dm}`$을 구한다.

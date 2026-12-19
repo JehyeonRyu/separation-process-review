@@ -31,9 +31,9 @@
 3. 용해도를 낮추는 제3 성분 첨가(anti-solvent, salting out)
 4. 화학 반응
 
-$$
+```math
 \Delta c = c - c_s, \qquad S = c/c_s\ (\text{과포화비}), \qquad s = S - 1
-$$
+```
 
 - 온도 퍼텐셜: $`\Delta T_c = T_s - T_c = \kappa\,\Delta y`$ (κ: T–y 선의 기울기)
 
@@ -67,16 +67,16 @@ MgSO₄ 30% 용액 1000 kg을 60°F로 냉각하고, 냉각 중 물의 5%가 증
 - Kelvin (Gibbs–Thomson) 식: 작은 입자일수록 용해도가 높다. $`\ln S = \dfrac{2\sigma V_M}{rRT}`$
 - 반지름 r인 핵의 자유에너지 변화:
 
-$$
+```math
 \Delta G = -\frac{4}{3}\pi r^3 \Delta G_v + 4\pi r^2 \sigma
-$$
+```
 
 - 부피 항(안정화)과 표면 항(불안정화)이 경쟁한다. $`d\Delta G/dr = 0`$에서 **임계 반지름**과 에너지 장벽이 정해진다.
 
-$$
+```math
 r_c = \frac{2\sigma V_M}{RT\ln S}, \qquad
 \Delta G_{crit} = \frac{16\pi\sigma^3 V_M^2}{3(RT\ln S)^2}
-$$
+```
 
 - r < $`r_c`$인 입자는 다시 녹고, r > $`r_c`$인 입자는 자란다.
 - 핵생성 속도: $`B^\circ = A\exp\left[-\dfrac{16\pi\sigma^3 V_M^2 N_a}{3\nu^2(RT)^3(\ln S)^2}\right]`$. 과포화가 어느 값을 넘으면 급격히 커진다.
@@ -108,11 +108,11 @@ $$
 
 **개체수 수지**에서 다음을 얻는다.
 
-$$
+```math
 -\frac{dn}{dL} = \frac{n}{G\tau}
 \quad\Rightarrow\quad
 n = n^\circ \exp\left(-\frac{L}{G\tau}\right)
-$$
+```
 
 - τ = $`V_{ML}/Q_{ML}`$: 모액 체류시간
 - **ln n vs L 그래프가 직선**이다. 기울기는 $`-1/(G\tau)`$, 절편은 $`\ln n^\circ`$다. 실험 체 분석 데이터로 G와 $`n^\circ`$를 구한다.

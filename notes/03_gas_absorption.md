@@ -38,14 +38,14 @@
 
 탑정 a, 탑저 b, 향류 흐름
 
-$$
+```math
 L_a x_a + V_b y_b = L_b x_b + V_a y_a
-$$
+```
 
-$$
+```math
 y = \frac{L}{V}x + \frac{V_a y_a - L_a x_a}{V}
 \qquad (\text{조작선})
-$$
+```
 
 - 흡수에서는 **조작선이 평형선 위**에 있다(탈거는 아래).
 - 묽은 용액이면 L/V가 거의 일정해서 조작선이 직선이다. 진한 용액이면 용질이 빠지면서 L, V가 변하므로 곡선이 된다. 이때는 용질이 없는 기준 $`L' = L(1-x)`$, $`V' = V(1-y)`$로 쓴다.
@@ -56,30 +56,30 @@ $$
 
 ## 3.6 흡수 속도와 탑 높이 (HTU·NTU)
 
-$$
+```math
 r = k_y a (y - y_i) = K_y a (y - y^*)
-$$
+```
 
 미소 높이 dZ에서의 수지로부터:
 
-$$
+```math
 Z_T = \frac{V/S}{K_y a}\int_{y_a}^{y_b}\frac{dy}{(1-y)(y-y^*)}
 \;\approx\; H_{Oy}\,N_{Oy}
-$$
+```
 
-$$
+```math
 H_{Oy} = \frac{V/S}{K_y a}, \qquad
 N_{Oy} = \int_{y_a}^{y_b}\frac{dy}{y - y^*}
-$$
+```
 
 - **NTU**: 농도 변화를 평균 추진력으로 나눈 값. 분리가 얼마나 어려운지를 나타낸다.
 - **HTU**: 전달 단위 하나의 높이. 장치가 얼마나 효율적인지를 나타낸다.
 - 평형선과 조작선이 모두 직선이면 로그평균 추진력을 쓴다.
 
-$$
+```math
 N_{Oy} = \frac{y_b - y_a}{\Delta \bar y_L}, \qquad
 \Delta \bar y_L = \frac{(y_b - y_b^*) - (y_a - y_a^*)}{\ln[(y_b - y_b^*)/(y_a - y_a^*)]}
-$$
+```
 
 - 막별 HTU를 합칠 때: $`H_{Oy} = H_y + \dfrac{mV}{L}H_x`$
 

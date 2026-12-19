@@ -33,13 +33,13 @@
 
 탑정 a에서 n단까지 수지를 세운다.
 
-$$
+```math
 L_a x_a + V_{n+1} y_{n+1} = L_n x_n + V_a y_a
-$$
+```
 
-$$
+```math
 y_{n+1} = \frac{L_n}{V_{n+1}}x_n + \frac{V_a y_a - L_a x_a}{V_{n+1}}
-$$
+```
 
 - 이 식을 xy 도표에 그린 것이 **조작선**이다.
 - L/V가 일정하면 직선이다.
@@ -51,21 +51,21 @@ $$
 
 평형선 $`y = mx + B`$와 조작선이 **둘 다 직선**이면 작도 없이 단 수를 계산할 수 있다.
 
-$$
+```math
 A \equiv \frac{L}{mV} \qquad(\text{흡수 인자}),\qquad S \equiv \frac{1}{A} = \frac{mV}{L}\qquad(\text{탈거 인자})
-$$
+```
 
 **흡수 (V상 기준)**
 
-$$
+```math
 N = \frac{\ln\left[(y_b - y_b^*)/(y_a - y_a^*)\right]}{\ln A}
-$$
+```
 
 **탈거 (L상 기준)**
 
-$$
+```math
 N = \frac{\ln\left[(x_a - x_a^*)/(x_b - x_b^*)\right]}{\ln S}
-$$
+```
 
 - A = 1(두 선이 평행)이면 $`N = \dfrac{y_b - y_a}{y_a - y_a^*}`$ (전체 농도 변화 / 일정한 추진력)
 - 흡수에서는 보통 **A > 1** 이 되도록 액 유량을 정한다. 보통 A ≈ 1.2–2.0이다.
