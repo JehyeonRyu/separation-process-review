@@ -74,4 +74,4 @@
 
 ## 관련 레포
 
-- [ipa-water-cyclohexane-study](https://github.com/jehyeon3084-coder/ipa-water-cyclohexane-study): 분리공정 팀 프로젝트(IPA–물–시클로헥산 불균일 공비 증류) 발표 준비 노트
+- [ipa-water-cyclohexane-study](https://github.com/JehyeonRyu/ipa-water-cyclohexane-study): 분리공정 팀 프로젝트(IPA–물–시클로헥산 불균일 공비 증류) 발표 준비 노트

@@ -32,4 +32,4 @@
 | 최적 운전 조건 (용매, T, P, 용매량, 환류비) | [6장](06_distillation_mccabe_thiele.md) |
 | 시뮬레이터 | COCO, DWSIM |
 
-> 우리 조의 실제 프로젝트(IPA–물–시클로헥산 불균일 공비 증류)는 별도 레포 [ipa-water-cyclohexane-study](https://github.com/jehyeon3084-coder/ipa-water-cyclohexane-study)에 정리했다.
+> 우리 조의 실제 프로젝트(IPA–물–시클로헥산 불균일 공비 증류)는 별도 레포 [ipa-water-cyclohexane-study](https://github.com/JehyeonRyu/ipa-water-cyclohexane-study)에 정리했다.
